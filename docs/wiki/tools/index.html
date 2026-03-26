@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tools API Wiki</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../index.html">pythonDogStackAuto Wiki</a>
+    <nav class="topnav">
+      <a href="./index.html" class="active">Tools API</a>
+      <a href="../app/index.html">App 开发文档</a>
+    </nav>
+  </header>
+  <main class="page-shell" data-role="index-page">
+    <section class="page-hero">
+      <p class="eyebrow">Tools Documentation</p>
+      <h1>Tools API 文档</h1>
+      <p>按模块浏览 `tools/` 下的工程化工具封装。支持前端搜索、模块独立入口和 API 示例查看。</p>
+      <div class="search-row">
+        <input type="search" placeholder="搜索模块、API、返回结构、关键词" data-role="search">
+        <span class="result-count" data-role="count"></span>
+      </div>
+    </section>
+    <section class="doc-grid" data-role="doc-list"></section>
+    <p class="empty-state" data-role="empty" hidden>没有匹配的模块。</p>
+  </main>
+  <script src="../assets/wiki-data.js"></script>
+  <script src="../assets/wiki.js"></script>
+  <script>window.WIKI_SITE.renderIndex("tools");</script>
+</body>
+</html>
+

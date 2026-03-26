@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>App 开发文档 Wiki</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../index.html">pythonDogStackAuto Wiki</a>
+    <nav class="topnav">
+      <a href="../tools/index.html">Tools API</a>
+      <a href="./index.html" class="active">App 开发文档</a>
+    </nav>
+  </header>
+  <main class="page-shell" data-role="index-page">
+    <section class="page-hero">
+      <p class="eyebrow">App Development</p>
+      <h1>App 层业务流程开发文档</h1>
+      <p>围绕 `app/` 目录说明入口、FlowBuilder 编排、脚本开发和业务闭环最佳实践。</p>
+      <div class="search-row">
+        <input type="search" placeholder="搜索 main_flow、flows、scripts、StepResult、FlowContext" data-role="search">
+        <span class="result-count" data-role="count"></span>
+      </div>
+    </section>
+    <section class="doc-grid" data-role="doc-list"></section>
+    <p class="empty-state" data-role="empty" hidden>没有匹配的文档页。</p>
+  </main>
+  <script src="../assets/wiki-data.js"></script>
+  <script src="../assets/wiki.js"></script>
+  <script>window.WIKI_SITE.renderIndex("app");</script>
+</body>
+</html>
+
